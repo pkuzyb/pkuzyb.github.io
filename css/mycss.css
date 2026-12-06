@@ -301,7 +301,7 @@ audio {
 .teach-media { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; width: 100%; }
 /* images keep natural aspect ratio (height:auto) and their prior display scale */
 .teach-img { width: 100%; height: auto; max-width: 185px; display: block; margin: 0 auto 0.6rem; }
-.vocal-tract-img { max-width: 300px; margin-top: 2.6rem; }
+.vocal-tract-img { max-width: 300px; margin-top: 3rem; }
 .spectrogram-wrap { position: relative; display: block; width: 100%; max-width: 100%; }
 .spectrogram-img { width: 100%; height: auto; max-width: 100%; display: block; margin: 0 auto 0.5rem; }
 .vowelspace-wrap { position: relative; display: inline-block; }
@@ -378,7 +378,7 @@ audio {
   margin: 0;
   transform: translateX(-50%);
 }
-.vocal-tract-wrap .aui-stack { position: absolute; top: 2%; left: -30%; transform: none; margin: 0; justify-content: flex-start; }
+.vocal-tract-wrap .aui-stack { position: absolute; top: 0; left: 0; transform: none; margin: 0; justify-content: flex-start; }
 .spectrogram-wrap .aui-stack,
 .whistle-wrap .aui-stack { top: 8%; left: 8%; transform: none; }
 .whistle-wrap .aiu-btn { background: rgba(0, 170, 255, 0.45); }
