@@ -190,6 +190,17 @@
         }
       };
 
+      // registry of all players on the page: playing one pauses all others
+      const players = [];
+      const pauseOthers = (current) => {
+        players.forEach(({ audio, btn }) => {
+          if (audio !== current && !audio.paused) {
+            audio.pause();
+            setIcon(btn, false);
+          }
+        });
+      };
+
       // trailer audio: round transparent-red button + an always-visible minimal progress bar
       const tSlot = document.querySelector(".trailer-slot");
       if (tSlot) {
@@ -198,8 +209,9 @@
         const tBar   = tSlot.querySelector(".aiu-bar");
         const tFill  = tSlot.querySelector(".aiu-fill");
         if (tAudio) tAudio.volume = 0.5; // comfortable playback volume
+        players.push({ audio: tAudio, btn: tBtn });
         tBtn.addEventListener("click", () => {
-          if (tAudio.paused) { tAudio.play().catch(() => {}); setIcon(tBtn, true); }
+          if (tAudio.paused) { pauseOthers(tAudio); tAudio.play().catch(() => {}); setIcon(tBtn, true); }
           else { tAudio.pause(); setIcon(tBtn, false); }
         });
         tAudio.addEventListener("timeupdate", () => {
@@ -220,6 +232,7 @@
         const audio = slot.querySelector(".aiu-audio");
         const bar   = slot.querySelector(".aiu-bar");
         const fill  = slot.querySelector(".aiu-fill");
+        players.push({ audio, btn });
 
         const show = () => { bar.style.display = "block"; };
         const maybeHide = () => { if (audio.paused) bar.style.display = "none"; };
@@ -229,7 +242,7 @@
 
         // green button plays / pauses
         btn.addEventListener("click", () => {
-          if (audio.paused) { audio.play().catch(() => {}); show(); setIcon(btn, true); }
+          if (audio.paused) { pauseOthers(audio); audio.play().catch(() => {}); show(); setIcon(btn, true); }
           else { audio.pause(); setIcon(btn, false); }
         });
 
