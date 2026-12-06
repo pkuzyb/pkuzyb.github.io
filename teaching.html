@@ -7,7 +7,7 @@
   <meta name="description" content="Yubin's personal website" />
   <meta name="keywords" content="phonetics, phonology, psycholinguistics, neurolinguistics, speech production, speech perception" />
   <meta name="author" content="Yubin" />
-  <link href="./css/mycss.css" rel="stylesheet" type="text/css" />
+  <link href="./css/mycss.css?v=20261205w" rel="stylesheet" type="text/css" />
  </head>
 
 
@@ -46,54 +46,137 @@
       <div class="scrollable">
               <p class="subtitle"><b>Courses</b></p>
 <p class="subsubtitle">  CSD 303: Speech Acoustics and Perception </p>
-<p class="subsubsubtitle">  Intro:  </p>
-          <div class="trailer-row">
-            <span class="alert" style="margin:0;">[trailer: listen!]</span>
-            <div class="trailer-slot">
-              <button class="trailer-btn" type="button" aria-label="Play trailer"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
-              <div class="aiu-bar" style="display:block; width:min(180px, 42vw);"><div class="aiu-fill"></div></div>
-              <audio id="trailerAudio" preload="auto">
-                <source src="./sounds/trailer.wav" type="audio/wav">
-                Your browser does not support the audio element.
-              </audio>
+<!-- compact 2-column card grid: each card = question header + its picture/audio -->
+          <div class="teach-grid">
+           <div class="teach-col">
+            <!-- card 1: trailer -->
+            <div class="teach-card" style="border-top:none;">
+              <div class="teach-card-q"><span class="alert" style="margin:0;">[trailer: listen!]</span></div>
+              <div class="teach-media">
+                <div class="trailer-slot">
+                  <button class="trailer-btn" type="button" aria-label="Play trailer"><svg width="22" height="18" viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polygon points="1,0.5 11,5 1,9.5" fill="#FFFFFF"/></svg></button>
+                  <div class="aiu-bar" style="display:block; width:min(280px, 55vw);"><div class="aiu-fill"></div></div>
+                  <audio id="trailerAudio" preload="auto">
+                    <source src="./sounds/trailer.wav" type="audio/wav">
+                    Your browser does not support the audio element.
+                  </audio>
+                </div>
+              </div>
             </div>
+            <!-- card 2: vocal tract -->
+            <div class="teach-card">
+              <div class="teach-card-q">What happens when we feed Yubin’s speech back through his /a/, /i/ or /u/ vocal tract on repeat?</div>
+              <div class="teach-media">
+                <div class="vocal-tract-wrap">
+                  <img class="teach-img vocal-tract-img" src="./pics/vocal_tract_yubin.png" alt="Yubin is sitting in your vocal tract" />
+                  <div class="aui-stack">
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play /a/">a</button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/lucier_a.wav"></audio>
+                    </div>
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play /i/">i</button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/lucier_i.wav"></audio>
+                    </div>
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play /u/">u</button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/lucier_u.wav"></audio>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 3: Newton flagon -->
+            <div class="teach-card">
+              <div class="teach-card-q">What vowels can we hear by filling Newton's flagon with beer?</div>
+              <div class="teach-media">
+                <div class="flagon-wrap">
+                  <img class="flagon-img" src="./pics/newton_flagon.png" alt="Newton's flagon" />
+                  <img class="newton-img" src="./pics/newton_portrait.jpeg" alt="Isaac Newton" />
+                </div>
+              </div>
+            </div>
+            <!-- card 4: whistle register -->
+            <div class="teach-card">
+              <div class="teach-card-q">Can you tell what lyrics Mariah Carey is singing in her whistle register?</div>
+              <div class="teach-media">
+                <div class="whistle-wrap">
+                  <img class="whistle-img" src="./pics/mariah_whistle_user.png" alt="Mariah Carey singing into a microphone with one hand at her ear" />
+                  <div class="aui-stack">
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play Mariah Carey Emotion 2"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/mariah_emotion2.wav"></audio>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+           </div><!-- /teach-col 1 -->
+           <div class="teach-col">
+            <!-- card 8: Hmong raj nplaim -->
+            <div class="teach-card">
+              <div class="teach-card-q">How does an instrument speak the Hmong language?</div>
+              <div class="teach-media">
+                <div class="hmong-fig-wrap">
+                  <img class="hmong-fig-img" src="./pics/raj_mother_slide51_0m036.png" alt="Hmong raj nplaim flute figure" />
+                  <div class="aui-stack">
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play Hmong raj nplaim audio"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/raj_mother_slide51.wav"></audio>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 6: auto-tune -->
+            <div class="teach-card">
+              <div class="teach-card-q">How to become a million-dollar auto-tune wizard?</div>
+              <div class="teach-media">
+                <div class="autotune-fig-wrap">
+                  <img class="autotune-fig-img" src="./pics/autotune_wizard_2s.png" alt="Auto-tune duck editor frame at 0:02" />
+                  <div class="aui-stack">
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play auto-tune duck audio"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/autotune_wizard.wav"></audio>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 7: hiccup -->
+            <div class="teach-card">
+              <div class="teach-card-q">What if a bad guy replaces Yubin's phoneme in one of the lecture recordings with a hiccup?</div>
+              <div class="teach-media">
+                <div class="spectrogram-wrap">
+                  <img class="spectrogram-img" src="./pics/hiccup_spectrogram.png" alt="Spectrogram with a hiccup replacing a phoneme" />
+                  <div class="aui-stack">
+                    <div class="aiu-slot single-aui">
+                      <button class="aiu-btn" type="button" aria-label="Play hiccup example"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
+                      <div class="aiu-bar"><div class="aiu-fill"></div></div>
+                      <audio class="aiu-audio" preload="none" src="./sounds/hiccup.wav"></audio>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 5: vowel space -->
+            <div class="teach-card">
+              <div class="teach-card-q">Starting from Adam and Eve's two vowels, how did perceptual dispersion make our vowel space evolve?</div>
+              <div class="teach-media">
+                <div class="vowelspace-wrap">
+                  <img class="vowelspace-img" src="./pics/vowel_space_adam_eve.jpg" alt="Vowel space with two dots" />
+                  <img class="adam-eve-img" src="./pics/adam_eve.png" alt="Adam and Eve" />
+                </div>
+              </div>
+            </div>
+           </div><!-- /teach-col 2 -->
           </div>
-
-<!-- Yubin's vocal tract (cartoon) with Alvin Lucier comic to its left -->
-<p class="subsubsubtitle">  Resonance:  </p>
-<div class="reson-row" style="display:flex; justify-content:center; align-items:center; gap: 3.5rem; flex-wrap:nowrap;">
-  <img class="reson-img" src="./pics/alvin_lucier_comic.png" alt="Alvin Lucier is sitting in a room" style="height: auto; width: 38vw; max-width: none; margin: 0;" />
-  <img class="reson-img reson-yubin" src="./pics/vocal_tract_yubin.png" alt="Yubin is sitting in your vocal tract" style="height: auto; width: 20vw; max-width: none; margin: 0;" />
-</div>
-          <p class="belowfigure">
-            Alvin Lucier is sitting in a room
-            <a href="https://www.youtube.com/watch?v=fAxHlLK3Oyk" target="_blank" rel="noopener" title="Alvin Lucier, I Am Sitting in a Room — YouTube" style="display:inline-block; vertical-align:-0.3em; margin:0 0.3rem;">
-              <svg width="30" height="21" viewBox="0 0 30 21" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YouTube"><rect width="30" height="21" rx="5" fill="#FF0000"/><polygon points="12,5.5 21,10.5 12,15.5" fill="#FFFFFF"/></svg>
-            </a>,
-            but Yubin is sitting in your vocal tract.
-            <br>What happens when Yubin's vocal tract listens to his recorded speech again, again and again?
-          </p>
-          <!-- a /i/ u vocal-tract shapes: labels baked into the picture; play buttons aligned under each label (YouTube-button size, semi-transparent) -->
-          <center>
-            <div class="aiu-wrap">
-              <img src="./pics/vocal_tract_aiu.png" alt="a /i/ u vocal tract shapes" style="width:100%;" />
-              <div class="aiu-slot" style="left:22%;">
-                <button class="aiu-btn" type="button" aria-label="Play /a/"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
-                <div class="aiu-bar"><div class="aiu-fill"></div></div>
-                <audio class="aiu-audio" preload="none" src="./sounds/lucier_a.wav"></audio>
-              </div>
-              <div class="aiu-slot" style="left:52%;">
-                <button class="aiu-btn" type="button" aria-label="Play /i/"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
-                <div class="aiu-bar"><div class="aiu-fill"></div></div>
-                <audio class="aiu-audio" preload="none" src="./sounds/lucier_i.wav"></audio>
-              </div>
-              <div class="aiu-slot" style="left:85%;">
-                <button class="aiu-btn" type="button" aria-label="Play /u/"><svg width="12" height="9" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><polygon points="2,0.5 11,4.5 2,8.5" fill="#FFFFFF"/></svg></button>
-                <div class="aiu-bar"><div class="aiu-fill"></div></div>
-                <audio class="aiu-audio" preload="none" src="./sounds/lucier_u.wav"></audio>
-              </div>
-            </div>
-          </center>
 
       <p class="subsubtitle">  Ling 410: Speaker Identification </p>
           <p style="text-indent: 2em;">  Acoustic Analysis of Prosody: Linguistic and Forensic Applications  [<a href="./documents/acoustic_analysis_of_prosody_oct2.pdf">lecture</a>, <a href="./documents/voice_quality_assignment.pdf"> lab</a>, <a href="./documents/Gujarati.zip">audio</a>] </p>
