@@ -426,7 +426,8 @@ audio {
   top: auto;
   transform: none;
   margin-left: 0;
-  flex: 0 0 auto;
+  flex: 1 1 auto;    /* bar absorbs the shrinking instead of squeezing the button */
+  min-width: 40px;
 }
 .trailer-slot .aiu-fill {
   background: rgba(200, 70, 70, 0.42);   /* transparent light red */
@@ -435,6 +436,7 @@ audio {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: 0 0 auto;    /* never let flex layout squeeze the round button */
   width: 52px;
   height: 52px;
   padding: 0;
@@ -453,6 +455,10 @@ audio {
   gap: 1rem;
   flex-wrap: wrap;
   margin-left: 25%;
+}
+/* narrower windows: pull the row left so button + bar always fit */
+@media (max-width: 900px) {
+  .trailer-row { margin-left: 8%; }
 }
 
 .subsubtitle {
