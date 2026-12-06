@@ -175,6 +175,21 @@
 
   <script>
     window.addEventListener("DOMContentLoaded", () => {
+      // swap a button's content to a pause icon while playing; restore when paused
+      const pauseIconFor = (btn) => {
+        const m = btn.innerHTML.match(/width="(\d+)"\s+height="(\d+)"/);
+        const w = m ? m[1] : 12, h = m ? m[2] : 9;
+        return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 12 9" xmlns="http://www.w3.org/2000/svg"><rect x="1.5" y="0.5" width="3" height="8" fill="#FFFFFF"/><rect x="7.5" y="0.5" width="3" height="8" fill="#FFFFFF"/></svg>';
+      };
+      const setIcon = (btn, playing) => {
+        if (playing) {
+          if (!btn.dataset.orig) btn.dataset.orig = btn.innerHTML;
+          btn.innerHTML = pauseIconFor(btn);
+        } else if (btn.dataset.orig) {
+          btn.innerHTML = btn.dataset.orig;
+        }
+      };
+
       // trailer audio: round transparent-red button + an always-visible minimal progress bar
       const tSlot = document.querySelector(".trailer-slot");
       if (tSlot) {
@@ -184,13 +199,13 @@
         const tFill  = tSlot.querySelector(".aiu-fill");
         if (tAudio) tAudio.volume = 0.5; // comfortable playback volume
         tBtn.addEventListener("click", () => {
-          if (tAudio.paused) { tAudio.play().catch(() => {}); }
-          else { tAudio.pause(); }
+          if (tAudio.paused) { tAudio.play().catch(() => {}); setIcon(tBtn, true); }
+          else { tAudio.pause(); setIcon(tBtn, false); }
         });
         tAudio.addEventListener("timeupdate", () => {
           if (tAudio.duration) tFill.style.width = (100 * tAudio.currentTime / tAudio.duration) + "%";
         });
-        tAudio.addEventListener("ended", () => { tFill.style.width = "0%"; });
+        tAudio.addEventListener("ended", () => { tFill.style.width = "0%"; setIcon(tBtn, false); });
         tBar.addEventListener("click", (e) => {
           const r = tBar.getBoundingClientRect();
           const p = (e.clientX - r.left) / r.width;
@@ -214,15 +229,15 @@
 
         // green button plays / pauses
         btn.addEventListener("click", () => {
-          if (audio.paused) { audio.play().catch(() => {}); show(); }
-          else { audio.pause(); }
+          if (audio.paused) { audio.play().catch(() => {}); show(); setIcon(btn, true); }
+          else { audio.pause(); setIcon(btn, false); }
         });
 
         // update the fill while playing
         audio.addEventListener("timeupdate", () => {
           if (audio.duration) fill.style.width = (100 * audio.currentTime / audio.duration) + "%";
         });
-        audio.addEventListener("ended", () => { fill.style.width = "0%"; maybeHide(); });
+        audio.addEventListener("ended", () => { fill.style.width = "0%"; maybeHide(); setIcon(btn, false); });
 
         // click on the bar to seek
         bar.addEventListener("click", (e) => {
