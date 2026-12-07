@@ -157,7 +157,7 @@ hr.projects-hr {
 }
 
 .intro {
-    font-size: 0.98rem;
+    font-size: 0.85rem;
     text-align: justify;
     font-family: 'Lora', Georgia, serif;
     font-weight: 400;
@@ -713,7 +713,7 @@ img.first_order { max-width: 60%; }
     .teach-card-q { font-size: 0.82rem; line-height: 1.3; margin-bottom: 0.4rem; }
     .alert { font-size: 0.95rem; padding: 0.3rem 0.7rem; }
     .teach-img { width: 100%; max-width: 150px; }
-    .intro { font-size: 1rem; line-height: 1.45; margin-bottom: 0.6rem; }
+    .intro { font-size: 0.85rem; line-height: 1.32; margin-bottom: 0.45rem; }
     .belowfigure { font-size: 0.95rem; padding-bottom: 0.4rem; }
     .abovefigure { font-size: 1rem; margin-bottom: 0.7rem; }
     hr.projects-hr { margin: 0.6rem 0; }
