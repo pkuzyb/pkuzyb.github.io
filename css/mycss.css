@@ -518,29 +518,27 @@ audio {
     font-family: "Times New Roman", Georgia, serif; /* new font family */
 }
 
-/* Projects: collapsible greenish tab boxes (click to expand) */
+/* Projects: only the title is a tab; body has no box */
 .proj-tab {
     margin: 0 0 0.7rem;
-    border: 1px solid #b7d3b2;
-    border-radius: 6px;
-    background: #f2f7f3;
-    overflow: hidden;
 }
 .proj-tab > summary {
     cursor: pointer;
     list-style: none;
-    padding: 0.55rem 0.9rem;
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
     font-weight: bold;
     color: #2b4f2c;
-    background: #eaf0ea;
-    border-left: 4px solid #3b7f3c;
+    background: rgba(234, 240, 234, 0.55);
+    border: 1px solid rgba(183, 211, 178, 0.7);
+    border-radius: 5px;
     user-select: none;
 }
 .proj-tab > summary::-webkit-details-marker { display: none; }
 .proj-tab > summary::before { content: "\25B8  "; font-size: 0.9em; }
 .proj-tab[open] > summary::before { content: "\25BE  "; }
-.proj-tab > summary:hover { background: #dfeade; }
-.proj-tab .proj-body { padding: 0.5rem 0.9rem 0.2rem; }
+.proj-tab > summary:hover { background: rgba(223, 234, 222, 0.8); }
+.proj-tab .proj-body { padding: 0.5rem 0.2rem 0.2rem; }
 
 .abovefigure {
     font-size: 1.2rem;
