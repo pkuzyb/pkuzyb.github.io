@@ -526,18 +526,25 @@ audio {
     cursor: pointer;
     list-style: none;
     display: inline-block;
-    padding: 0.35rem 0.7rem;
+    padding: 0.2rem 0;
     font-weight: bold;
     color: #000;
-    background: rgba(234, 240, 234, 0.55);
-    border: 1px solid rgba(183, 211, 178, 0.7);
-    border-radius: 5px;
+    background: none;
+    border: none;
     user-select: none;
 }
 .proj-tab > summary::-webkit-details-marker { display: none; }
-.proj-tab > summary::before { content: "\25B8  "; font-size: 0.9em; }
-.proj-tab[open] > summary::before { content: "\25BE  "; }
-.proj-tab > summary:hover { background: rgba(223, 234, 222, 0.8); }
+.proj-tab > summary::before {
+    content: "\25B8";
+    display: inline-block;
+    font-size: 1.4em;
+    line-height: 1;
+    color: #3f7a3f;
+    margin-right: 0.45rem;
+    vertical-align: -0.09em;
+}
+.proj-tab[open] > summary::before { content: "\25BE"; }
+.proj-tab > summary:hover { text-decoration: underline; }
 .proj-tab .proj-body { padding: 0.5rem 0.2rem 0.2rem; }
 
 .abovefigure {
