@@ -528,7 +528,7 @@ audio {
     display: inline-block;
     padding: 0.35rem 0.7rem;
     font-weight: bold;
-    color: #2b4f2c;
+    color: #000;
     background: rgba(234, 240, 234, 0.55);
     border: 1px solid rgba(183, 211, 178, 0.7);
     border-radius: 5px;
