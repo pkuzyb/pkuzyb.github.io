@@ -157,9 +157,11 @@ hr.projects-hr {
 }
 
 .intro {
-    font-size: 1.25rem;
+    font-size: 1.22rem;
     text-align: justify;
-    font-family: 'Poppins', 'Quicksand', 'Nunito', sans-serif;
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 400;
+    line-height: 1.65;
     color: #2b2b2b;
     padding-bottom: 1rem; /* prevents margin collapse */
     margin-bottom: 0;
