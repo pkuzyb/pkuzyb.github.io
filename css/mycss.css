@@ -707,10 +707,15 @@ img.first_order { max-width: 60%; }
     .subsubsubtitle::before { left: 1.1rem; }
     /* teaching grid: single column on phone — each topic fills one row */
     .teach-grid { flex-direction: column; gap: 0.6rem; margin: 0.4rem 0 1.2rem; }
+    /* let the flex columns shrink below their content width, otherwise the
+       470px whistle image widens the column and clips text on the right */
+    .teach-col { min-width: 0; }
     .teach-card { padding: 0 0 0.95rem; margin: 0 0 1.1rem; }
     .teach-card-q { font-size: 0.82rem; line-height: 1.3; margin-bottom: 0.4rem; }
     .alert { font-size: 0.95rem; padding: 0.3rem 0.7rem; }
     .teach-img { width: 100%; max-width: 150px; }
+    /* vocal tract head needs to read clearly on a phone — let it grow past the 150px cap */
+    .vocal-tract-img { max-width: 260px; margin-top: 1.5rem; }
     .intro { font-size: 1rem; line-height: 1.45; margin-bottom: 0.6rem; }
     .belowfigure { font-size: 0.95rem; padding-bottom: 0.4rem; }
     .abovefigure { font-size: 1rem; margin-bottom: 0.7rem; }
